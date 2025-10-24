@@ -1,0 +1,14 @@
+{
+	"folders": [],
+	"settings": {
+		"sshfs.configs": [
+			{
+				"name": "vxdb01",
+				"username": "z5711602",
+				"password": "Wearethechampion.",
+				"root": "/localstorage/z5711602",
+				"host": "vxdb01.cse.unsw.edu.au"
+			}
+		]
+	}
+}

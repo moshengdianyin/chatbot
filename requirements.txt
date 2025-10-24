@@ -1,0 +1,8 @@
+python-dotenv
+langgraph>=0.0.15
+langchain>=0.0.267
+langchain-openai>=0.0.2
+langchain-community>=0.0.10
+langchain-core>=0.1.0
+langchain-text-splitters>=0.0.1
+faiss-cpu>=1.7.4
